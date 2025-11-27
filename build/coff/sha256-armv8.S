@@ -15,7 +15,7 @@
 //
 // See original module at CRYPTOGAMS for further details.
 
-.comm	__blst_platform_cap,4
+.extern __blst_platform_cap
 .text
 
 .p2align	6

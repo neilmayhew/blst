@@ -43,7 +43,7 @@ $pre="blst_";
 ($ctx,$inp,$num,$Ktbl)=map("x$_",(0..2,30));
 
 $code.=<<___;
-.comm	__blst_platform_cap,4
+.extern __blst_platform_cap
 .text
 
 .align	6

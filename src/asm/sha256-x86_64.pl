@@ -61,7 +61,7 @@ $_end="16*$SZ+2*8(%rsp)";
 $framesz="16*$SZ+3*8";
 
 $code=<<___;
-.comm	__blst_platform_cap,4
+.extern __blst_platform_cap
 
 .section	.rodata
 .align	64

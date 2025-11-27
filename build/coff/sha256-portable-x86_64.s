@@ -1,4 +1,4 @@
-.comm	__blst_platform_cap,4
+.extern __blst_platform_cap
 .text	
 
 .globl	blst_sha256_block_data_order

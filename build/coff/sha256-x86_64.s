@@ -1,4 +1,4 @@
-.comm	__blst_platform_cap,4
+.extern __blst_platform_cap
 
 .section	.rdata
 .p2align	6

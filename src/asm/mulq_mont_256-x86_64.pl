@@ -39,7 +39,7 @@ my @acc=map("%r$_",(9..15));
 my ($hi, $a0) = ("%rbp", $r_ptr);
 
 $code.=<<___;
-.comm	__blst_platform_cap,4
+.extern __blst_platform_cap
 .text
 
 .globl	mul_mont_sparse_256

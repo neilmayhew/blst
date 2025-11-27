@@ -132,7 +132,7 @@ ___
 }
 
 $code=<<___;
-.comm	__blst_platform_cap,4
+.extern __blst_platform_cap
 .text
 
 .globl	$func

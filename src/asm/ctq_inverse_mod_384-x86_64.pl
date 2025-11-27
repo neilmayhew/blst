@@ -95,7 +95,7 @@ my $cnt = "%edi";
 $frame = 8*11+2*512;
 
 $code.=<<___;
-.comm	__blst_platform_cap,4
+.extern __blst_platform_cap
 .text
 
 .globl	ct_inverse_mod_384

@@ -47,7 +47,7 @@ $b_ptr = "%rbx";
 { my @acc=(@acc,"%rax","%rbx","%rbp",$a_ptr);	# all registers are affected
 						# except for $n_ptr and $r_ptr
 $code.=<<___;
-.comm	__blst_platform_cap,4
+.extern __blst_platform_cap
 .text
 
 ########################################################################
